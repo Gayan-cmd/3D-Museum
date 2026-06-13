@@ -1,0 +1,30 @@
+# ============================================================
+# Ignore everything by default
+# ============================================================
+*
+
+# ============================================================
+# Allow only C/C++ source and header files
+# ============================================================
+
+# Allow directories to be traversed
+!*/
+
+# Allow C and C++ source files
+!*.c
+!*.cpp
+!*.cc
+!*.cxx
+
+# Allow header files
+!*.h
+!*.hpp
+
+# Allow project & solution files (optional - remove if not needed)
+!*.sln
+!*.vcxproj
+!*.vcxproj.filters
+
+# Allow this .gitignore and README
+!.gitignore
+!README.md
